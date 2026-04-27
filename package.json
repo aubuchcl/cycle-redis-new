@@ -1,0 +1,14 @@
+{
+  "name": "dev-rel-1",
+  "version": "1.0.0",
+  "description": "Redis-backed visit counter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.1",
+    "redis": "^4.7.0"
+  }
+}
